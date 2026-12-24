@@ -122,7 +122,7 @@ function Home() {
           <EditorialButton to="/services" className="button-cream">View all services</EditorialButton>
         </div>
         <div className="service-editorial">
-          {services.slice(0, 3).map((service, index) => (
+          {services.slice(0, 4).map((service, index) => (
             <Link className={`feature-item item-${index + 1}`} to="/services" key={service.name}>
               <img src={service.image} alt={service.name} />
               <div><span>0{index + 1}</span><h3>{service.name}</h3><ArrowRight /></div>
@@ -137,6 +137,7 @@ function Home() {
           <article><span>01</span><h3>Personal, always</h3><p>Thoughtful consultations and treatments shaped around your features, lifestyle and confidence.</p></article>
           <article><span>02</span><h3>Beautifully detailed</h3><p>Precision, premium products and considered artistry in every finishing touch.</p></article>
           <article><span>03</span><h3>Your moment</h3><p>A warm, elevated experience where you can pause, reset and leave feeling luminous.</p></article>
+          <article><span>04</span><h3>Self-love first</h3><p>A calm, luxurious space to celebrate your beauty and feel completely yourself.</p></article>
         </div>
       </section>
 
